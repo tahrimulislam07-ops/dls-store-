@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="DLS STORE - Dream League Soccer top-up shop in Bangladesh.">
+<title>DLS STORE | DLS Top-Up Bangladesh</title>
+<style>
+:root{
+ --bg:#0b1120;--panel:#141e30;--gold:#f5b82e;
+ --white:#fff;--muted:#a9b5c8;--green:#20c879;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:var(--bg);
+ color:var(--white);line-height:1.6}
+header{background:#101827;padding:17px 6%;
+ display:flex;justify-content:space-between;align-items:center;
+ position:sticky;top:0;z-index:10;border-bottom:1px solid #263248}
+.logo{font-size:25px;font-weight:900}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{text-align:center;padding:85px 20px;
+ background:radial-gradient(ellipse at top,#29415e,#0b1120 70%)}
+.tag{color:var(--gold);font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:clamp(36px,7vw,65px);line-height:1.1;margin:18px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 25px}
+.btn{display:inline-block;border:0;border-radius:8px;padding:13px 23px;
+ background:var(--gold);color:#101827;font-weight:bold;
+ text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+section{padding:65px 6%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px}
+.heading p{color:var(--muted);margin-top:7px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);
+ gap:15px;margin-top:-25px;position:relative;padding:0 6%}
+.feature{background:var(--panel);border:1px solid #29364a;
+ border-radius:12px;padding:20px;text-align:center}
+.feature .emoji{font-size:27px}
+.feature p{font-size:13px;color:var(--muted)}
+.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:25px}
+.tab{padding:10px 19px;border-radius:30px;border:1px solid #34445e;
+ background:transparent;color:white;cursor:pointer}
+.tab.active{background:var(--gold);color:#101827;border-color:var(--gold)}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.product{background:var(--panel);border:1px solid #29364a;
+ border-radius:14px;padding:24px;text-align:center}
+.product-icon{font-size:55px;margin:10px}
+.product h3{font-size:20px}
+.product p{color:var(--muted);font-size:13px;margin:7px}
+.price{color:var(--gold);font-size:25px;font-weight:bold;margin:13px}
+.product .btn{width:100%}
+.payment-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:650px;margin:auto}
+.payment{background:var(--panel);border:1px solid #29364a;
+ border-radius:12px;padding:23px;text-align:center}
+.payment h3{margin-bottom:8px}
+.payment p{color:var(--muted);font-size:14px}
+.contact{max-width:600px;margin:auto;background:var(--panel);
+ border:1px solid #29364a;padding:25px;border-radius:15px}
+label{display:block;margin-top:13px;font-size:14px}
+input,textarea,select{width:100%;padding:13px;margin-top:7px;
+ border-radius:7px;border:1px solid #35445a;background:#0b1120;
+ color:white;font:inherit}
+.contact .btn{width:100%;margin-top:17px}
+.note{color:var(--muted);font-size:12px;margin-top:12px}
+footer{padding:30px 6%;text-align:center;background:#101827;
+ border-top:1px solid #29364a;color:var(--muted)}
+footer strong{color:var(--gold)}
+@media(max-width:650px){
+ header{flex-direction:column;gap:12px}
+ nav{justify-content:center;gap:13px}
+ .features{grid-template-columns:1fr;padding:0 5%}
+ .payment-grid{grid-template-columns:1fr}
+ section{padding:48px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">DLS <span>STORE</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#packages">Top-up</a>
+  <a href="#payment">Payment</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="tag">DREAM LEAGUE SOCCER TOP-UP</div>
+ <h1>BUILD YOUR <span>DREAM TEAM</span></h1>
+ <p>Get your DLS top-up through DLS STORE.
+ Simple ordering and local payment options in Bangladesh.</p>
+ <a href="#packages" class="btn">EXPLORE PACKAGES →</a>
+</section>
+
+<div class="features">
+ <div class="feature"><div class="emoji">⚡</div>
+  <strong>Easy Ordering</strong><p>Order through WhatsApp</p></div>
+ <div class="feature"><div class="emoji">💳</div>
+  <strong>Local Payment</strong><p>bKash and Nagad</p></div>
+ <div class="feature"><div class="emoji">🎮</div>
+  <strong>DLS Focused</strong><p>Made for DLS players</p></div>
+</div>
+
+<section id="packages">
+ <div class="heading">
+  <h2>TOP-UP PACKAGES</h2>
+  <p>Choose your preferred DLS package.</p>
+ </div>
+ <div class="tabs">
+  <button class="tab active" onclick="showProducts('all',this)">All</button>
+  <button class="tab" onclick="showProducts('coins',this)">Coins</button>
+  <button class="tab" onclick="showProducts('gems',this)">Gems</button>
+ </div>
+ <div class="products" id="products"></div>
+</section>
+
+<section id="payment">
+ <div class="heading">
+  <h2>PAYMENT METHODS</h2>
+  <p>Pay using your preferred local payment service.</p>
+ </div>
+ <div class="payment-grid">
+  <div class="payment">
+   <h2 style="color:#e94b91">bKash</h2>
+   <h3>Mobile Payment</h3>
+   <p>Payment number: ADD YOUR BKASH NUMBER</p>
+  </div>
+  <div class="payment">
+   <h2 style="color:#ed8b35">Nagad</h2>
+   <h3>Mobile Payment</h3>
+   <p>Payment number: ADD YOUR NAGAD NUMBER</p>
+  </div>
+ </div>
+ <p class="note" style="text-align:center">
+ Please confirm the payment number with the store before sending money.
+ </p>
+</section>
+
+<section id="contact">
+ <div class="heading">
+  <h2>PLACE YOUR ORDER</h2>
+  <p>Fill in your details to prepare a WhatsApp order.</p>
+ </div>
+ <form class="contact" onsubmit="placeOrder(event)">
+  <label>Your Name</label>
+  <input id="customer" required placeholder="Your name">
+  <label>DLS Player ID</label>
+  <input id="player" required placeholder="Your player ID">
+  <label>Select Package</label>
+  <select id="package" required>
+   <option value="">Choose a package</option>
+  </select>
+  <label>Payment Method</label>
+  <select id="method" required>
+   <option value="">Select payment method</option>
+   <option>bKash</option>
+   <option>Nagad</option>
+  </select>
+  <label>Payment Transaction ID (if already paid)</label>
+  <input id="transaction" placeholder="Optional">
+  <button type="submit" class="btn">ORDER VIA WHATSAPP</button>
+  <p class="note">Never share your game password or payment PIN.
+   Your order will be sent to the store for confirmation.</p>
+ </form>
+</section>
+</main>
+
+<footer>
+ <div class="logo">DLS <span>STORE</span></div>
+ <p>Dream League Soccer top-up service.</p>
+ <p style="margin-top:12px">© 2026 DLS STORE. All rights reserved.</p>
+ <p class="note">Independent third-party service. Not affiliated with
+ or endorsed by First Touch Games.</p>
+</footer>
+
+<script>
+// EDIT THESE SAMPLE PACKAGES AND PRICES
+const products=[
+ {id:1,type:"coins",name:"Coins Package 1",amount:"Small Coins Pack",price:100,icon:"🪙"},
+ {id:2,type:"coins",name:"Coins Package 2",amount:"Medium Coins Pack",price:250,icon:"💰"},
+ {id:3,type:"coins",name:"Coins Package 3",amount:"Large Coins Pack",price:500,icon:"🏆"},
+ {id:4,type:"gems",name:"Gems Package 1",amount:"Small Gems Pack",price:100,icon:"💎"},
+ {id:5,type:"gems",name:"Gems Package 2",amount:"Medium Gems Pack",price:250,icon:"💎"},
+ {id:6,type:"gems",name:"Gems Package 3",amount:"Large Gems Pack",price:500,icon:"💎"}
+];
+
+// ADD YOUR WHATSAPP NUMBER WITH COUNTRY CODE.
+// Example format: 8801XXXXXXXXX (no + sign)
+const WHATSAPP_NUMBER="";
+
+function money(n){
+ return "৳"+n.toLocaleString("en-BD");
+}
+
+function showProducts(type,button){
+ document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ const list=products.filter(p=>type==="all"||p.type===type);
+ document.getElementById("products").innerHTML=list.map(p=>`
+  <article class="product">
+   <div class="product-icon">${p.icon}</div>
+   <h3>${p.name}</h3>
+   <p>${p.amount}</p>
+   <div class="price">${money(p.price)}</div>
+   <button class="btn" onclick="selectPackage(${p.id})">ORDER NOW</button>
+  </article>
+ `).join("");
+}
+
+function selectPackage(id){
+ document.getElementById("package").value=String(id);
+ document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+
+function placeOrder(e){
+ e.preventDefault();
+ if(!/^8801[3-9]\d{8}$/.test(WHATSAPP_NUMBER)){
+  alert("Store WhatsApp number is not configured yet. Please add it in the website code.");
+  return;
+ }
+ const name=document.getElementById("customer").value.trim();
+ const player=document.getElementById("player").value.trim();
+ const id=Number(document.getElementById("package").value);
+ const product=products.find(p=>p.id===id);
+ const method=document.getElementById("method").value;
+ const transaction=document.getElementById("transaction").value.trim();
+ if(!product)return;
+ const message=[
+  "Hello DLS STORE! I want to place an order.",
+  "",
+  "Customer: "+name,
+  "DLS Player ID: "+player,
+  "Package: "+product.name,
+  "Price: "+money(product.price),
+  "Payment: "+method,
+  "Transaction ID: "+(transaction||"Not paid yet"),
+  "",
+  "Please confirm my order."
+ ].join("\n");
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+
+  "?text="+encodeURIComponent(message),"_blank");
+}
+
+const select=document.getElementById("package");
+products.forEach(p=>{
+ const option=document.createElement("option");
+ option.value=p.id;
+ option.textContent=p.name+" - "+money(p.price);
+ select.appendChild(option);
+});
+
+showProducts("all",document.querySelector(".tab"));
+</script>
+</body>
+</html>
